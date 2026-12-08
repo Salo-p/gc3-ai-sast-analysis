@@ -1,0 +1,13 @@
+file,finding_id,cwe,issue_summary,severity,gc3_lifecycle_state
+db_manager.py,SAST-001,CWE-798,Hardcoded default credential and plaintext password storage in SQLite users table,High,promoted
+db_manager.py,HARDEN-001,CWE-1188,Unconditional mock transaction and goal seeding during database initialization,Low,hardening_item
+db_manager.py,HARDEN-002,CWE-276,SQLite database created in executable directory without explicit file ACL hardening,Low,hardening_item
+db_manager.py,DISCONF-001,CWE-89,Parameterized SQLite queries and deterministic mock PRNG verified safe,Low,disconfirmed
+investments.py,HARDEN-001,CWE-20,Unvalidated local CSV ingestion lacking schema or NaN checks before model fit,Low,hardening_item
+investments.py,HARDEN-002,CWE-1188,Hardcoded mock dataset path without synthetic data indicator in UI banner,Low,hardening_item
+investments.py,DISCONF-001,CWE-502,In-memory scikit-learn training verified free of unsafe pickle or eval sinks,Low,disconfirmed
+app.py,SAST-001,CWE-22,Arbitrary file write and deletion via unsanitized upload filename in /analyse,Critical,promoted
+app.py,SAST-002,CWE-489,Flask debug mode hardcoded in entrypoint with raw HTTP 500 exception disclosure,High,promoted
+app.py,HARDEN-001,CWE-306,Unauthenticated external Gemini API consumption and unbounded upload size,Medium,hardening_item
+app.py,HARDEN-002,CWE-1236,LLM-generated strings appended to questions.csv without formula neutralization,Low,hardening_item
+app.py,DISCONF-001,CWE-798,API key loaded safely via os.getenv without hardcoded secrets in source,Low,disconfirmed
