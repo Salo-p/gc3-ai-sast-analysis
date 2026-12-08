@@ -5,7 +5,7 @@ Quantitative evaluation of the UK Government Cyber Coordination Centre (GC3) AI 
 ## Methodology
 1. **Static Analysis:** Applied the UK Gov `uk-gov-cyber/GC3-AI-SAST-Toolkit` one-shot prompt across `db_manager.py`, `investments.py`, and `app.py` using source-to-sink validation and negative-control gates.
 2. **Evidence Triage:** Classified all 12 candidate observations into GC3 lifecycle states (`promoted`, `hardening_item`, and `disconfirmed`) mapped to CWE categories.
-3. **Data Wrangling & Metrics:** Built `analyze_sast.py` using `pandas` to quantify signal-to-noise rates, severity distributions, and module-level risk concentration.
+3. **Data Wrangling & Metrics:** Built `analyse_sast.py` using `pandas` to quantify signal-to-noise rates, severity distributions, and module-level risk concentration.
 
 ## Key Findings & Metrics
 - **Modules Audited:** 3 Python files (`app.py`, `db_manager.py`, `investments.py`)
